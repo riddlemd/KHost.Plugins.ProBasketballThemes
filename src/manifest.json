@@ -1,0 +1,131 @@
+{
+  "$schema": "https://raw.githubusercontent.com/riddlemd/KHost/main/src/KHost.Abstractions/Models/Plugins/manifest.schema.json",
+  "id": "96db6fd5-515e-4219-9891-ad3e934f5c34",
+  "name": "Pro Basketball Team Themes",
+  "version": "1.0.0",
+  "author": "KHost",
+  "description": "Console themes in the colours of all 30 North American pro basketball teams. An unofficial fan pack, not affiliated with or endorsed by any league or team.",
+  "icon": "palette",
+  "themes": [
+    {
+      "name": "Atlanta Hawks",
+      "file": "themes/basketball-atlanta-hawks.css"
+    },
+    {
+      "name": "Boston Celtics",
+      "file": "themes/basketball-boston-celtics.css"
+    },
+    {
+      "name": "Brooklyn Nets",
+      "file": "themes/basketball-brooklyn-nets.css"
+    },
+    {
+      "name": "Charlotte Hornets",
+      "file": "themes/basketball-charlotte-hornets.css"
+    },
+    {
+      "name": "Chicago Bulls",
+      "file": "themes/basketball-chicago-bulls.css"
+    },
+    {
+      "name": "Cleveland Cavaliers",
+      "file": "themes/basketball-cleveland-cavaliers.css"
+    },
+    {
+      "name": "Dallas Mavericks",
+      "file": "themes/basketball-dallas-mavericks.css"
+    },
+    {
+      "name": "Denver Nuggets",
+      "file": "themes/basketball-denver-nuggets.css"
+    },
+    {
+      "name": "Detroit Pistons",
+      "file": "themes/basketball-detroit-pistons.css"
+    },
+    {
+      "name": "Golden State Warriors",
+      "file": "themes/basketball-golden-state-warriors.css"
+    },
+    {
+      "name": "Houston Rockets",
+      "file": "themes/basketball-houston-rockets.css"
+    },
+    {
+      "name": "Indiana Pacers",
+      "file": "themes/basketball-indiana-pacers.css"
+    },
+    {
+      "name": "Los Angeles Clippers",
+      "file": "themes/basketball-los-angeles-clippers.css"
+    },
+    {
+      "name": "Los Angeles Lakers",
+      "file": "themes/basketball-los-angeles-lakers.css"
+    },
+    {
+      "name": "Memphis Grizzlies",
+      "file": "themes/basketball-memphis-grizzlies.css"
+    },
+    {
+      "name": "Miami Heat",
+      "file": "themes/basketball-miami-heat.css"
+    },
+    {
+      "name": "Milwaukee Bucks",
+      "file": "themes/basketball-milwaukee-bucks.css"
+    },
+    {
+      "name": "Minnesota Timberwolves",
+      "file": "themes/basketball-minnesota-timberwolves.css"
+    },
+    {
+      "name": "New Orleans Pelicans",
+      "file": "themes/basketball-new-orleans-pelicans.css"
+    },
+    {
+      "name": "New York Knicks",
+      "file": "themes/basketball-new-york-knicks.css"
+    },
+    {
+      "name": "Oklahoma City Thunder",
+      "file": "themes/basketball-oklahoma-city-thunder.css"
+    },
+    {
+      "name": "Orlando Magic",
+      "file": "themes/basketball-orlando-magic.css"
+    },
+    {
+      "name": "Philadelphia 76ers",
+      "file": "themes/basketball-philadelphia-76ers.css"
+    },
+    {
+      "name": "Phoenix Suns",
+      "file": "themes/basketball-phoenix-suns.css"
+    },
+    {
+      "name": "Portland Trail Blazers",
+      "file": "themes/basketball-portland-trail-blazers.css"
+    },
+    {
+      "name": "Sacramento Kings",
+      "file": "themes/basketball-sacramento-kings.css"
+    },
+    {
+      "name": "San Antonio Spurs",
+      "file": "themes/basketball-san-antonio-spurs.css"
+    },
+    {
+      "name": "Toronto Raptors",
+      "file": "themes/basketball-toronto-raptors.css"
+    },
+    {
+      "name": "Utah Jazz",
+      "file": "themes/basketball-utah-jazz.css"
+    },
+    {
+      "name": "Washington Wizards",
+      "file": "themes/basketball-washington-wizards.css"
+    }
+  ]
+}

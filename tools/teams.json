@@ -1,0 +1,50 @@
+{
+  "plugin": {
+    "id": "96db6fd5-515e-4219-9891-ad3e934f5c34",
+    "name": "Pro Basketball Team Themes",
+    "version": "1.0.0",
+    "author": "KHost",
+    "description": "Console themes in the colours of all 30 North American pro basketball teams. An unofficial fan pack, not affiliated with or endorsed by any league or team.",
+    "icon": "palette"
+  },
+  "prefix": "basketball",
+  "teamCount": 30,
+  "source": "Team colours from each team's published palette (via teamcolorcodes.com), with the Utah Jazz in their 2025 purple.",
+  "roles": {
+    "dark": "The team's darkest colour: it tints the backgrounds. Black teams lean on their primary's hue instead.",
+    "primary": "Buttons, selections and the playing song. Lightened as needed to read on the dark background.",
+    "accent": "Links, badges and highlights. Lightened as needed in the same way."
+  },
+  "teams": [
+    { "id": "basketball-atlanta-hawks",            "name": "Atlanta Hawks",           "dark": "#26282A", "primary": "#E03A3E", "accent": "#C1D32F" },
+    { "id": "basketball-boston-celtics",           "name": "Boston Celtics",          "dark": "#007A33", "primary": "#007A33", "accent": "#BA9653" },
+    { "id": "basketball-brooklyn-nets",            "name": "Brooklyn Nets",           "dark": "#000000", "primary": "#FFFFFF", "accent": "#707372" },
+    { "id": "basketball-charlotte-hornets",        "name": "Charlotte Hornets",       "dark": "#1D1160", "primary": "#00788C", "accent": "#A1A1A4" },
+    { "id": "basketball-chicago-bulls",            "name": "Chicago Bulls",           "dark": "#000000", "primary": "#CE1141", "accent": "#FFFFFF" },
+    { "id": "basketball-cleveland-cavaliers",      "name": "Cleveland Cavaliers",     "dark": "#041E42", "primary": "#860038", "accent": "#FDBB30" },
+    { "id": "basketball-dallas-mavericks",         "name": "Dallas Mavericks",        "dark": "#002B5E", "primary": "#00538C", "accent": "#B8C4CA" },
+    { "id": "basketball-denver-nuggets",           "name": "Denver Nuggets",          "dark": "#0E2240", "primary": "#FEC524", "accent": "#1D428A" },
+    { "id": "basketball-detroit-pistons",          "name": "Detroit Pistons",         "dark": "#1D42BA", "primary": "#C8102E", "accent": "#BEC0C2" },
+    { "id": "basketball-golden-state-warriors",    "name": "Golden State Warriors",   "dark": "#1D428A", "primary": "#FFC72C", "accent": "#1D428A" },
+    { "id": "basketball-houston-rockets",          "name": "Houston Rockets",         "dark": "#000000", "primary": "#CE1141", "accent": "#C4CED4" },
+    { "id": "basketball-indiana-pacers",           "name": "Indiana Pacers",          "dark": "#002D62", "primary": "#FDBB30", "accent": "#BEC0C2" },
+    { "id": "basketball-los-angeles-clippers",     "name": "Los Angeles Clippers",    "dark": "#1D428A", "primary": "#C8102E", "accent": "#BEC0C2" },
+    { "id": "basketball-los-angeles-lakers",       "name": "Los Angeles Lakers",      "dark": "#552583", "primary": "#FDB927", "accent": "#552583" },
+    { "id": "basketball-memphis-grizzlies",        "name": "Memphis Grizzlies",       "dark": "#12173F", "primary": "#5D76A9", "accent": "#F5B112" },
+    { "id": "basketball-miami-heat",               "name": "Miami Heat",              "dark": "#000000", "primary": "#98002E", "accent": "#F9A01B" },
+    { "id": "basketball-milwaukee-bucks",          "name": "Milwaukee Bucks",         "dark": "#00471B", "primary": "#00471B", "accent": "#EEE1C6" },
+    { "id": "basketball-minnesota-timberwolves",   "name": "Minnesota Timberwolves",  "dark": "#0C2340", "primary": "#236192", "accent": "#78BE20" },
+    { "id": "basketball-new-orleans-pelicans",     "name": "New Orleans Pelicans",    "dark": "#0C2340", "primary": "#C8102E", "accent": "#85714D" },
+    { "id": "basketball-new-york-knicks",          "name": "New York Knicks",         "dark": "#006BB6", "primary": "#F58426", "accent": "#006BB6" },
+    { "id": "basketball-oklahoma-city-thunder",    "name": "Oklahoma City Thunder",   "dark": "#002D62", "primary": "#007AC1", "accent": "#EF3B24" },
+    { "id": "basketball-orlando-magic",            "name": "Orlando Magic",           "dark": "#000000", "primary": "#0077C0", "accent": "#C4CED4" },
+    { "id": "basketball-philadelphia-76ers",       "name": "Philadelphia 76ers",      "dark": "#002B5C", "primary": "#006BB6", "accent": "#ED174C" },
+    { "id": "basketball-phoenix-suns",             "name": "Phoenix Suns",            "dark": "#1D1160", "primary": "#E56020", "accent": "#1D1160" },
+    { "id": "basketball-portland-trail-blazers",   "name": "Portland Trail Blazers",  "dark": "#000000", "primary": "#E03A3E", "accent": "#FFFFFF" },
+    { "id": "basketball-sacramento-kings",         "name": "Sacramento Kings",        "dark": "#5A2D81", "primary": "#5A2D81", "accent": "#63727A" },
+    { "id": "basketball-san-antonio-spurs",        "name": "San Antonio Spurs",       "dark": "#000000", "primary": "#C4CED4", "accent": "#FFFFFF" },
+    { "id": "basketball-toronto-raptors",          "name": "Toronto Raptors",         "dark": "#000000", "primary": "#CE1141", "accent": "#A1A1A4" },
+    { "id": "basketball-utah-jazz",                "name": "Utah Jazz",               "dark": "#000000", "primary": "#753BBD", "accent": "#FFFFFF" },
+    { "id": "basketball-washington-wizards",       "name": "Washington Wizards",      "dark": "#002B5C", "primary": "#E31837", "accent": "#C4CED4" }
+  ]
+}
