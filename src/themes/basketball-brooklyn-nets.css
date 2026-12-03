@@ -7,8 +7,8 @@
   --kh-primary-subtle: rgba(255, 255, 255, 0.14);
   --kh-primary-dim: rgba(255, 255, 255, 0.08);
   --kh-accent: #828584;
-  --kh-accent-hover: #737675;
-  --kh-accent-bright: #9FA1A0;
+  --kh-accent-hover: #707372;
+  --kh-accent-bright: #A0A3A2;
   --kh-accent-glow: rgba(130, 133, 132, 0.45);
   --kh-bg: #121212;
   --kh-button-primary-text: #121212;
@@ -17,8 +17,8 @@
   --kh-bg-card-dark: #181818;
   --kh-bg-elevated: #282828;
   --kh-bg-input: #0D0D0D;
-  --kh-border: rgba(130, 133, 132, 0.28);
-  --kh-border-bright: rgba(130, 133, 132, 0.55);
+  --kh-border: rgba(204, 204, 204, 0.22);
+  --kh-border-bright: rgba(204, 204, 204, 0.45);
   --kh-text: #F0F0F0;
   --kh-text-secondary: #CCCCCC;
   --kh-text-muted: #9E9E9E;
@@ -41,7 +41,7 @@
   --bs-border-color: var(--kh-border);
   --bs-border-color-translucent: var(--kh-border);
   --bs-link-color: var(--kh-accent-bright);
-  --bs-link-hover-color: #B4B5B4;
+  --bs-link-hover-color: #B9BCBB;
   --bs-primary: var(--kh-primary);
   --bs-primary-rgb: 255, 255, 255;
   --bs-table-hover-bg: var(--kh-primary-subtle);
@@ -54,7 +54,7 @@
   --kh-primary-glow-strong: rgba(255, 255, 255, 0.7);
   --kh-primary-bright-glow: rgba(255, 255, 255, 0.7);
   --kh-badge-info-bg: rgba(130, 133, 132, 0.2);
-  --kh-badge-info-text: #9FA1A0;
+  --kh-badge-info-text: #A0A3A2;
   --kh-badge-info-border: rgba(130, 133, 132, 0.4);
   --kh-scrim: rgba(13, 13, 13, 0.72);
   --kh-track-bg: rgba(240, 240, 240, 0.1);
